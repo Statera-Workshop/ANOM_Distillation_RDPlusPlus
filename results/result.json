@@ -1,0 +1,17 @@
+{
+ "name": "unsb_rdpp",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "AUROC",
+ "value": 0.7481,
+ "chance": 0.5,
+ "first10_loss": 0.58351,
+ "last10_loss": 11.04618,
+ "gpu_h": 0.017,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:41",
+ "notes": "RD++ (Tien et al. 2023) reduced: RD4AD with a multi-scale projection layer between the frozen teacher and the bottleneck; projection trained so that its output on cut-paste synthetic anomalies matches that on the clean crop (reconstruction) + per-layer compactness (variance) term (weight 0.1); Workshop: optimal-transport losses replaced by these two; 7433 normal train crops, test 6699 (4848 anomalous), 4000 steps; seed 777"
+}
